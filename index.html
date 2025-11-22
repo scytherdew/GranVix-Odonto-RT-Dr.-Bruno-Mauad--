@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>GranVix Odonto — Excelência em Odontologia | Vitória - ES</title>
+<meta content="GranVix Odonto - Clínica odontológica em Vitória (ES). Periodontia, Implantes, Prótese, Laserterapia, Dentística, Ortodontia, Cirurgia e Harmonização Facial." name="description"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23006fbf'/%3E%3Ctext x='50' y='57' font-size='46' fill='white' font-family='Arial, sans-serif' text-anchor='middle'%3EGV%3C/text%3E%3C/svg%3E" rel="icon"/>
+<style>
+:root{
+  --blue:#0a66d6;
+  --deep:#003a70;
+  --muted:#6b7280;
+  --glass: rgba(255,255,255,0.85);
+  --card-shadow: 0 6px 30px rgba(2,10,40,0.12);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0b2540;
+  background: linear-gradient(180deg,#ffffff 0%, #f7fbff 100%);
+}
+*{box-sizing:border-box}
+body{margin:0;line-height:1.5;-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:28px 20px;box-sizing:border-box} 
+.header{padding:18px 0}
+
+.header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{
+  width:64px;height:64px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--blue),var(--deep));
+  color:white;font-weight:700;font-size:20px;box-shadow:0 6px 20px rgba(10,80,160,0.22)
+}
+.nav{display:flex;gap:12px;align-items:center}
+.btn{padding:10px 16px;background:var(--blue);color:white;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:var(--card-shadow);border:none;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid rgba(10,80,160,0.12);color:var(--deep)}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:18px}
+.left h1{font-size:32px;margin:0 0 12px}
+.lead{color:var(--muted);font-size:16px;margin-bottom:18px}
+.features{display:flex;gap:12px;flex-wrap:wrap}
+.card{background:var(--glass);padding:18px;border-radius:14px;box-shadow:var(--card-shadow);border:1px solid rgba(10,80,160,0.04)}
+.pulse{display:inline-flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg, rgba(10,110,214,0.12), rgba(0,60,112,0.06));font-weight:600;color:var(--deep)}
+.hero-cta{display:flex;gap:12px;margin-top:16px}
+.hero-illustration{background:linear-gradient(180deg,#f8fbff,white);padding:20px;border-radius:18px;border:1px solid rgba(10,80,160,0.04);box-shadow:var(--card-shadow)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.service{background:white;padding:16px;border-radius:12px;border:1px solid rgba(10,80,160,0.04);text-align:center}
+.service h4{margin:8px 0 0}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.member{background:white;padding:14px;border-radius:12px;text-align:center;border:1px solid rgba(10,80,160,0.04);box-shadow:0 6px 20px rgba(3,20,60,0.06)}
+.member img{width:110px;height:110px;border-radius:999px;object-fit:cover;border:6px solid white;margin-top:-60px;box-shadow:0 12px 30px rgba(3,20,60,0.08)}
+.footer{margin-top:36px;padding:24px;background:linear-gradient(180deg,rgba(10,110,214,0.06),rgba(0,60,112,0.02));border-radius:14px}
+.grid-2{display:grid;grid-template-columns:1fr 360px;gap:20px}
+.contact-card{background:white;padding:16px;border-radius:12px}
+.small{font-size:13px;color:var(--muted)}
+.tweet{background:#e8f0ff;border-left:4px solid var(--blue);padding:12px;border-radius:8px}
+.footer-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.map{border-radius:10px;overflow:hidden;border:1px solid rgba(10,80,160,0.06)}
+.badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(10,110,214,0.1);color:var(--deep);font-weight:700}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr}
+  .services{grid-template-columns:repeat(2,1fr)}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .grid-2{grid-template-columns:1fr}
+}
+
+/* Additional symmetry & responsive improvements */
+main{display:block}
+.header, .footer{align-items:center}
+.logo{width:64px;height:64px}
+.header .nav a{padding:8px 10px}
+.hero{align-items:start}
+.hero-illustration{display:flex;flex-direction:column;justify-content:space-between}
+.services .service{min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.team .member{display:flex;flex-direction:column;align-items:center;padding:18px}
+.member img{margin-top:-70px}
+@media (max-width:980px){
+  .team .member{padding:16px}
+  .logo{width:56px;height:56px}
+  .hero{gap:20px}
+  .services{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  .header{flex-direction:column;gap:10px;align-items:flex-start}
+  .nav{width:100%;justify-content:space-between}
+  .hero{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr}
+  .team{grid-template-columns:1fr}
+}
+
+/* Team symmetry improvements */
+.team{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+  align-items:stretch;
+}
+.member{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  padding:18px;
+  border-radius:12px;
+  min-height:320px;
+  justify-content:flex-start;
+  background:linear-gradient(180deg,white, #fbfdff);
+  border:1px solid rgba(10,80,160,0.06);
+}
+.member .photo{
+  width:120px;
+  height:120px;
+  border-radius:999px;
+  object-fit:cover;
+  border:6px solid white;
+  margin-top:-60px;
+  box-shadow:0 12px 30px rgba(3,20,60,0.06);
+}
+.member h3{margin:12px 0 4px;font-size:16px}
+.member .role{font-size:13px;color:var(--muted);margin-bottom:12px}
+.member .actions{margin-top:auto;width:100%}
+.member .actions .btn{width:100%}
+
+
+/* Team symmetry improvements - ensured */
+.team{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+  align-items:stretch;
+  margin-top:18px;
+}
+.member{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+  border-radius:14px;
+  min-height:320px;
+  justify-content:flex-start;
+  background:linear-gradient(180deg,white, #fbfdff);
+  border:1px solid rgba(10,80,160,0.06);
+}
+.member .photo{
+  width:120px;
+  height:120px;
+  border-radius:999px;
+  object-fit:cover;
+  border:6px solid white;
+  margin-top:-60px;
+  box-shadow:0 12px 30px rgba(3,20,60,0.06);
+}
+.member h3{margin:12px 0 4px;font-size:18px}
+.member .role{font-size:13px;color:var(--muted);margin-bottom:12px}
+.member .actions{margin-top:auto;width:100%}
+.member .actions .btn{width:100%}
+
+</style>
+<style>
+#clinicMap{width:100%;height:420px;min-height:360px;position:relative;background:#ffffff;}
+.leaflet-container{background:#fff;}
+</style>
+<style>
+#clinicMap, #clinicMapFallback_removed { width:100%; height:420px; min-height:360px; background:#fff; }
+.leaflet-container { background: #fff; }
+</style>
+<style>
+
+/* GranVix — Team section responsive styles (injected) */
+.gv-section { padding: 48px 16px; font-family: "Helvetica Neue", Arial, sans-serif; }
+.gv-container { max-width: 1100px; margin: 0 auto; }
+.gv-section-title { text-align: center; font-size: 28px; margin: 0 0 8px; }
+.gv-section-sub { text-align: center; color: #555; margin: 0 0 28px; }
+
+.gv-team-grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+.gv-card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); text-align: center; display: flex; flex-direction: column; }
+.gv-card-media { width: 100%; height: 160px; overflow: hidden; border-radius: 10px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; background: #f6f6f6; }
+.gv-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gv-name { margin: 8px 0 4px; font-size: 18px; }
+.gv-role { margin: 0 0 12px; color: #666; font-size: 14px; }
+.gv-btn { align-self: center; text-decoration: none; padding: 10px 16px; border-radius: 999px; border: 1px solid #0077cc; display: inline-block; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .gv-team-grid { grid-template-columns: repeat(2, 1fr); }
+  .gv-card-media { height: 140px; }
+}
+@media (max-width: 520px) {
+  .gv-team-grid { grid-template-columns: 1fr; }
+  .gv-card-media { height: 180px; }
+  .gv-section-title { font-size: 22px; }
+}
+
+</style>
+<style>
+/* Team icons styling */
+.gv-card-icon { width: 100%; height: 160px; display:flex; align-items:center; justify-content:center; border-radius:10px; background:#f7f8fa; margin-bottom:12px; }
+.gv-card-icon svg { width: 60%; height: 60%; color: #6b7280; display:block; }
+@media (max-width:900px){ .gv-card-icon{height:140px} }
+@media (max-width:520px){ .gv-card-icon{height:180px} .gv-card-icon svg{width:56%} }
+</style><style>
+/* Modern blue/white team icons */
+.gv-card-icon {
+  width: 100%;
+  height: 160px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:14px;
+  background: linear-gradient(135deg, #e8f0ff, #ffffff);
+  margin-bottom:14px;
+  box-shadow: 0 8px 20px rgba(30, 111, 251, 0.15);
+}
+.gv-card-icon svg {
+  width: 70%;
+  height: 70%;
+  display:block;
+}
+@media (max-width:900px){ .gv-card-icon{height:150px} }
+@media (max-width:520px){ .gv-card-icon{height:180px} }
+</style></head>
+<body>
+<div class="container">
+<header class="header">
+<div class="brand">
+<div class="logo">GV</div>
+<div>
+<div style="font-weight:800;font-size:18px">GranVix Odonto</div>
+<div class="small">Excelência em Odontologia — Vitória, ES</div>
+</div>
+</div>
+<nav class="nav">
+<a class="small" href="#servicos">Serviços</a>
+<a class="small" href="#equipe">Equipe</a>
+<a class="btn ghost" href="https://wa.me/5527992714172?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20GranVix%20Odonto." rel="noopener noreferrer" target="_blank">Entrar em contato</a>
+<a href="https://wa.me/5527992714172" class="btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="left">
+<div class="pulse">Clínica Premium • Atendimento personalizado</div>
+<h1>GranVix Odonto — Sorrisos com tecnologia e sensibilidade</h1>
+<p class="lead">Tratamentos completos em Periodontia, Implantes, Próteses, Laserterapia, Dentística, Ortodontia, Cirurgia e Harmonização Facial.</p>
+<div class="card">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div>
+<div style="font-weight:800;font-size:14px">Endereço</div>
+<div class="small">Condomínio do Edifício Omega Center - Av. Nossa Sra. da Penha, sala 104 - Santa Lucia, Vitória - ES, 29056-245</div>
+</div>
+<div style="text-align:right">
+<div class="small">Contato</div>
+<div style="font-weight:800">(27) 99271-4172</div>
+</div>
+</div>
+<div class="hero-cta" style="margin-top:12px">
+<a href="https://wa.me/5527992714172" class="btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+<a class="btn ghost" href="https://wa.me/5527992714172?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20GranVix%20Odonto." rel="noopener noreferrer" target="_blank">Entrar em contato</a>
+</div>
+</div>
+<div class="features" style="margin-top:18px">
+<div class="card small">Atendimento com equipamentos de última geração</div>
+<div class="card small">Protocolos de segurança e biossegurança</div>
+<div class="card small">Experiência em estética e função</div>
+</div>
+<div class="services" id="servicos">
+<div class="service">
+<div style="font-size:22px">🦷</div>
+<h4>Periodontia</h4>
+<div class="small">Tratamento da gengiva e tecidos de suporte.</div>
+</div>
+<div class="service">
+<div style="font-size:22px">🪛</div>
+<h4>Implantes</h4>
+<div class="small">Reabilitação com implantes osseointegrados.</div>
+</div>
+<div class="service">
+<div style="font-size:22px">⚙️</div>
+<h4>Prótese</h4>
+<div class="small">Próteses fixas e removíveis com excelência.</div>
+</div>
+<div class="service">
+<div style="font-size:22px">🔵</div>
+<h4>Laserterapia</h4>
+<div class="small">Aceleração de cicatrização e alívio da dor.</div>
+</div>
+<div class="service">
+<div style="font-size:22px">✨</div>
+<h4>Dentística</h4>
+<div class="small">Estética restauradora e facetas.</div>
+</div>
+<div class="service">
+<div style="font-size:22px">🔩</div>
+<h4>Ortodontia</h4>
+<div class="small">Aparelhos tradicionais e alinhadores.</div>
+</div>
+</div>
+</div>
+<aside class="hero-illustration card">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div>
+<div style="font-weight:800">Atendimento de alto padrão</div>
+<div class="small">Agende com nossos especialistas</div>
+</div>
+<div class="badge">Horário Flexível</div>
+</div>
+<div style="margin-top:16px">
+<div class="tweet">
+<div style="font-weight:800">O RT @mauadbruno</div>
+<div class="small" style="margin-top:6px">Parabéns à equipe da GranVix Odonto — referência em inovação e cuidado ao paciente. Sorrisos que transformam vidas!</div>
+<div class="small" style="margin-top:8px">— @drbrunomauad</div>
+</div>
+</div>
+<div style="margin-top:14px">
+<div style="font-weight:700">Redes</div>
+<div class="footer-links">
+<a class="small" href="https://www.instagram.com/granvixodonto/" target="_blank">Instagram — @granvixodonto</a>
+<a class="small" href="https://www.instagram.com/drbrunomauad/" target="_blank">Instagram — @drbrunomauad</a>
+</div>
+</div>
+<div style="margin-top:14px">
+<div style="font-weight:700">Equipe em destaque</div>
+<div style="display:flex;gap:10px;margin-top:10px">
+<a class="btn" href="https://wa.me/5527992714172" rel="noopener noreferrer" target="_blank">Marcar Consulta com Dr. Bruno Mauad</a>
+</div>
+</div>
+</aside>
+</section>
+<!-- Início: Seção Equipe — Especialistas GranVix (substituída para layout responsivo e simétrico) -->
+<section class="gv-section gv-team" id="equipe">
+<div class="gv-container">
+<h2 class="gv-section-title">Equipe — Especialistas GranVix</h2>
+<p class="gv-section-sub">Profissionais experientes e atualizados</p>
+<div class="gv-team-grid">
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Dr. Bruno Mauad</h3>
+<p class="gv-role">Especialista em Implantes &amp; Harmonização Facial</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Dr. André Saquetto</h3>
+<p class="gv-role">Cirurgia &amp; Periodontia</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Dra. Maithe Malheiros</h3>
+<p class="gv-role">Ortodontia &amp; Dentística</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Dra. Camila Campos</h3>
+<p class="gv-role">Prótese &amp; Reabilitação Oral</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Dra. Caroline Miranda</h3>
+<p class="gv-role">Laserterapia &amp; Estética</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+<article class="gv-card">
+
+<div aria-hidden="true" class="gv-card-icon">
+<svg height="130" viewbox="0 0 64 64" width="130" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="20" fill="#ffffff" r="14" stroke="#1e6ffb" stroke-width="3"></circle>
+<path d="M12 56c0-11 9-20 20-20s20 9 20 20" fill="#ffffff" stroke="#1e6ffb" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+</div>
+
+<h3 class="gv-name">Atendimento Geral GranVix Odontologia</h3>
+<p class="gv-role">Atendimento integral com equipe multidisciplinar</p>
+<a href="https://wa.me/5527992714172" class="gv-btn" href="https://wa.me/5527992714172">Marcar Consulta</a>
+</article>
+</div>
+</div>
+</section>
+<!-- Fim: Seção Equipe -->
+</main>
+<section id="localizacao" style="margin-top:28px">
+<h2>Localização — GranVix Odonto</h2>
+<div style="display:grid;grid-template-columns:1fr 360px;gap:16px;align-items:start;">
+<div class="card" style="padding:0;border-radius:12px;overflow:hidden">
+<!-- Responsive Google Maps iframe (reliable rendering) -->
+<div style="position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;">
+<iframe allowfullscreen="" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3935.00985349516!2d-40.30135568477786!3d-20.300277781435774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xbef113a0f4c7a7%3A0x0!2sCondom%C3%ADnio%20do%20Edif%C3%ADcio%20Omega%20Center%20-%20Av.%20Nossa%20Sra.%20da%20Penha%2C%20Sala%20104%2C%20Vit%C3%B3ria%20-%20ES%2C%2029056-245!5e0!3m2!1spt-BR!2sbr!4v1699999999999" style="border:0;position:absolute;left:0;top:0;width:100%;height:100%;" width="600"></iframe>
+</div>
+</div>
+<div class="card" style="padding:16px">
+<div style="font-weight:800">Endereço</div>
+<div class="small">Condomínio do Edifício Omega Center - Av. Nossa Sra. da Penha, sala 104 - Santa Lucia, Vitória - ES, 29056-245</div>
+<div class="small" style="margin-top:10px">Telefone: <strong>(27) 99271-4172</strong></div>
+<div class="small" style="margin-top:10px">O mapa acima é embutido pelo Google Maps e é a forma mais confiável para visualização.</div>
+<div style="margin-top:12px">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Condom%C3%ADnio+do+Edif%C3%ADcio+Omega+Center+Av.+Nossa+Sra.+da+Penha+Sala+104+Vit%C3%B3ria+ES" target="_blank">Abrir no Google Maps</a>
+<a class="btn ghost" href="https://wa.me/5527992714172" style="margin-left:8px" target="_blank">WhatsApp</a>
+</div>
+</div>
+</div>
+</section>
+<footer class="footer">
+<div class="container" style="padding:0">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+<div>
+<div style="font-weight:800">GranVix Odonto</div>
+<div class="small">Condomínio do Edifício Omega Center — Sala 104 • Vitória - ES</div>
+</div>
+<div style="text-align:right">
+<div class="small">Redes</div>
+<div class="small"><a href="https://www.instagram.com/granvixodonto/" target="_blank">Instagram</a> • <a href="https://www.instagram.com/drbrunomauad/" target="_blank">Dr. Bruno Mauad</a></div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<!-- Modal template -->
+<div id="modal" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,10,30,0.4)">
+<div style="max-width:720px;width:100%;background:white;border-radius:12px;padding:18px;box-shadow:0 18px 60px rgba(3,20,60,0.3)">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<div id="modalTitle" style="font-weight:800">Agendar</div>
+<button class="btn ghost" onclick="closeModal()">Fechar</button>
+</div>
+<div id="modalBody" style="margin-top:12px"></div>
+</div>
+</div>
+</body>
+</html>
